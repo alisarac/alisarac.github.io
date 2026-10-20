@@ -457,6 +457,7 @@ img { max-width: 100%; }
 }
 .shots--phone img { width: min(13.5rem, 46vw); border-radius: 0.55rem; }
 .shots--wear img { width: min(11rem, 40vw); border-radius: 50%; border-width: 2px; }
+.shots--tablet img { width: min(28rem, 82vw); border-radius: 0.55rem; }
 
 .facts { margin: 0; }
 .fact {
